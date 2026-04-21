@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+/* Load local Inter fonts */
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/Inter_24pt-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/Inter_24pt-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/Inter_24pt-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/Inter_24pt-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/Inter_24pt-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/Inter_24pt-SemiBoldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/Inter_24pt-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/Inter_24pt-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/Inter_24pt-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/Inter_24pt-BlackItalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+}
+
+/* Configure Tailwind theme with custom font and colors */
+@theme {
+  --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
+  --color-main: #2B2D42;
+  --color-secondary: #8D99AE;
+  --color-mainTertiary: #2A4266;
+  --color-mainSecondary: #3B3E57;
+  --color-red: #D80032;
+  --color-redHover: #F5013A;
+  --color-redLight: #FF4D6D;
+  --color-green: #30D5C8;
+  --color-greenDark :#00332f;
+  --color-yellow: #FCFFA3;
+  --color-yellowDark: #675C00;
+  --color-orange: #F46C3B;
+  --color-orangeDark: #360E00;
+}
+/* Hide browser built-in password visibility button */
+input[type="password"]::-webkit-outer-spin-button,
+input[type="password"]::-webkit-inner-spin-button,
+input[type="password"]::-webkit-credentials-auto-fill-button {
+  display: none;
+}
+
+/* For Edge and IE */
+input[type="password"]::-ms-reveal {
+  display: none;
+}
+
+/* Toast progress bar animation */
+@keyframes shrink-x {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
